@@ -14,7 +14,7 @@ Replicates of the same sample, or samples from the same batch, are not independe
 
 ## Workflow
 1. Ask which column identifies the group (batch, lot, sample ID) and which is the target. If unclear, propose candidates from the column names and state the assumption.
-2. Run the audit (`pip install leakage-guard`, or use the bundled script):
+2. Run the audit (`pip install git+https://github.com/netoquimico/leakage-guard`):
    `leakage-guard data.csv --target y --group batch`
 3. Read the three findings:
    - **group_overlap**: groups present in both train and test.
