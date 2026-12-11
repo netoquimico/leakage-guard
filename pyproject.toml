@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "leakage-guard"
+version = "0.1.0"
+description = "Detect data leakage (batch/replicate overlap, duplicates, optimistic CV) in chemometrics and pharma ML."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = ["numpy", "pandas", "scikit-learn"]
+
+[project.scripts]
+leakage-guard = "leakage_guard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
